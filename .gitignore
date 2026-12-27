@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Others
+.vs
+.mp4
+.env
+.venv
+.venv/
+.vscode
